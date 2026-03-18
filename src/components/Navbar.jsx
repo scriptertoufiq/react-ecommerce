@@ -6,8 +6,8 @@ export default function Navbar() {
         <div className="navbar-container">
             <Link to="/" className="navbar-logo">E-Commerce</Link>
             <div className="navbar-links">
-                <Link to="/auth" className="navbar-link">Login</Link>
-                <Link to="/checkout" className="navbar-link">Checkout</Link>
+                <Link to="/" className="navbar-link">Home</Link>
+                <Link to="/checkout" className="navbar-link">Cart</Link>
             </div>
             <div className="navbar-auth">
                 <div className="navbar-auth-links">
